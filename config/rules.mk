@@ -113,7 +113,7 @@ endif
 
 ifndef TARGETS
 ifeq (,$(filter-out WINNT WINCE,$(OS_ARCH)))
-TARGETS		= $(LIBRARY) $(SHARED_LIBRARY) $(IMPORT_LIBRARY)
+TARGETS		= $(SHARED_LIBRARY) $(IMPORT_LIBRARY)
 ifdef MOZ_DEBUG_SYMBOLS
 ifdef MSC_VER
 ifneq (,$(filter-out 1100 1200,$(MSC_VER)))
@@ -122,7 +122,7 @@ endif
 endif
 endif
 else
-TARGETS		= $(LIBRARY) $(SHARED_LIBRARY)
+TARGETS		= $(SHARED_LIBRARY)
 endif
 endif
 
